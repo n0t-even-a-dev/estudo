@@ -1,1 +1,1 @@
-python exercises 1 to 18
+exercícios de python 1 ao 18
