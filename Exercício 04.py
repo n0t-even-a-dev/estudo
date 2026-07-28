@@ -1,4 +1,4 @@
-#Exercício 4: Faça um programa que peça dois números e imprima a soma.
+#Exercício 4: Faça um programa que peça 4 valores e mostre a média.
 
 n1 = float(input("Digite a primeira nota: "))
 n2 = float(input("Digite a segunda nota: "))
