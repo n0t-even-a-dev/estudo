@@ -1,1 +1,1 @@
-exercícios do 1 ao 11 até agora
+exercícios em python do 1 ao 11
