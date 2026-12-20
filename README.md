@@ -1,1 +1,1 @@
-exercícios em python do 1 ao 11
+exercícios de programação (simples e comuns demais para serem considerado projetos)
