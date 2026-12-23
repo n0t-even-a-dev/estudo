@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Hello World</title>
+  <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 150vh;
+      display: grid;
+      place-items: center;
+    }
+
+    #saida {
+      font-size: 100px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="saida"></h1>
+
+  <script type="py">
+from pyscript import display
+display("Hello, World!", target="saida")
+  </script>
+</body>
+</html>
