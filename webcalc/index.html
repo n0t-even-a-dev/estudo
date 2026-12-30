@@ -3,29 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div style="display: inline-block; text-align: center;">
-    <input type="text" id="input" placeholder="Digite um número">
-
-    <select id="operacao">
-      <option value="+">+</option>
-      <option value="-">−</option>
-      <option value="*">×</option>
-      <option value="/">÷</option>
-    </select>
-
-    <input type="text" id="input2" placeholder="Digite outro número">
+  <div>
+    <input type="text" id="visor" readonly>
+    <br>
+    <button data-valor="7">7</button>
+    <button data-valor="8">8</button>
+    <button data-valor="9">9</button>
+    <button data-valor="/">÷</button>
+    <br>
+    <button data-valor="4">4</button>
+    <button data-valor="5">5</button>
+    <button data-valor="6">6</button>
+    <button data-valor="*">×</button>
+    <br>
+    <button data-valor="1">1</button>
+    <button data-valor="2">2</button>
+    <button data-valor="3">3</button>
+    <button data-valor="-">−</button>
+    <br>
+    <button data-valor="0">0</button>
+    <button data-valor=".">.</button>
+    <button id="igual">=</button>
+    <button data-valor="+">+</button>
+    <br>
+    <button id="limpar">C</button>
 
     <br><br>
 
-    <button id="calcular">=</button>
-    
-    <br><br>
-    
     <output id="resultado"></output>
   </div>
-
   <script src="script.js"></script>
 </body>
 </html>
