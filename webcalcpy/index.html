@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora</title>
+  <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+</head>
+<body>
+  <div style="display: inline-block; text-align: center;">
+    <input type="text" id="input" placeholder="Digite um número">
+
+    <select id="operacao">
+      <option value="+">+</option>
+      <option value="-">−</option>
+      <option value="*">×</option>
+      <option value="/">÷</option>
+    </select>
+
+    <input type="text" id="input2" placeholder="Digite outro número">
+
+    <br>
+
+    <button id="calcular">=</button>
+    <output id="resultado"></output>
+  </div>
+
+  <script type="py">
+from pyscript import document, when
+
+@when("click", "#calcular")
+def calcular(event):
+    resultado = document.querySelector("#resultado")
+    try:
+        a = float(document.querySelector("#input").value.replace(",", "."))
+        b = float(document.querySelector("#input2").value.replace(",", "."))
+        op = document.querySelector("#operacao").value
+
+        if op == "+":
+            r = a + b
+        elif op == "-":
+            r = a - b
+        elif op == "*":
+            r = a * b
+        else:
+            r = a / b
+
+        resultado.textContent = r
+    except ValueError:
+        resultado.textContent = "Digite apenas números"
+    except ZeroDivisionError:
+        resultado.textContent = "Não dá para dividir por zero"
+  </script>
+</body>
+</html>
